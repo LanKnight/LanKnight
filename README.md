@@ -31,7 +31,7 @@
 
 ## 🔥 Contribution Heatmap / 贡献热力图
 
-<img src="assets/contributions.png" alt="Contribution heatmap" width="786" />
+<img src="https://raw.githubusercontent.com/LanKnight/LanKnight/7f28712b3d4cf059d06e54e8841f7f53ba3b738f/assets/contributions.png" alt="Contribution heatmap" width="786" />
 
 </div>
 
@@ -76,5 +76,3 @@
   修改配色只需替换上面 URL 里的色值（不带 #）。
   贡献热力图由 generate_heatmap.py 根据真实数据生成，更新数据后重新运行脚本即可。
 -->
-
-<!-- deployed: 1797679128 -->

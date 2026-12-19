@@ -31,7 +31,7 @@
 
 ## 🔥 Contribution Heatmap / 贡献热力图
 
-<img src="assets/contributions.svg" alt="Contribution heatmap" width="786" />
+<img src="assets/contributions.png" alt="Contribution heatmap" width="786" />
 
 </div>
 

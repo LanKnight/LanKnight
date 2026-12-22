@@ -50,12 +50,8 @@
 | Project / 项目 | Stack / 技术 | Description / 简介 |
 | :--- | :--- | :--- |
 | [**lankhub**](https://github.com/LanKnight/lankhub) | `TypeScript` | Personal knowledge hub · 个人知识中枢 ⭐ 3 |
-| [**home_of_elderly_gardeners**](https://github.com/LanKnight/home_of_elderly_gardeners) | `Dart` | Gardening assistant app for seniors · 老年园艺助手应用 ⭐ 2 |
 | [**lank**](https://github.com/LanKnight/lank) | `Python` | Personal utility collection · 个人工具集合 ⭐ 1 |
 | [**retailflow-analytics**](https://github.com/LanKnight/retailflow-analytics) | `Python` | Retail footfall heatmap analytics (YOLO + ByteTrack + Streamlit) · 客流热力分析 |
-| [**chem-knowledge-base**](https://github.com/LanKnight/chem-knowledge-base) | `Python` | Chemistry knowledge base · 化学知识库 |
-| [**godot-ai**](https://github.com/LanKnight/godot-ai) | `GDScript` | MCP server for Godot engine (fork) · Godot 引擎 MCP Server |
-| [**EchoMusic**](https://github.com/LanKnight/EchoMusic) | `TypeScript` | Third-party Kugou music player (fork) · 第三方酷狗概念版音乐播放器 |
 
 <div align="center">
 
